@@ -44,8 +44,8 @@
           "blur": true
         }
       },
-      "size": 203924502,
-      "sha256": "3eb7b4e81de8a09cddd01e6835df58604904cff2dc4668885b67fe19629132ff",
+      "size": 204380400,
+      "sha256": "20dd7b2a2ae52e2a25fd7f6cb50d4727f40977d21ef512acc28f59bb2d171371",
       "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/artdeco.zip",
       "preview": "previews/artdeco.png"
     },
@@ -78,8 +78,8 @@
           "blur": true
         }
       },
-      "size": 98865165,
-      "sha256": "b90ce9712e1497e4ac13f47a8311744fe5df69f43546af8b8372b9a984e015ad",
+      "size": 99081846,
+      "sha256": "76d8f7c85a424486b57e65dac253a57c961ec2bb7777460ca74d95314fef629f",
       "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/bokeh.zip",
       "preview": "previews/bokeh.png"
     },
@@ -112,8 +112,8 @@
           "blur": true
         }
       },
-      "size": 30305189,
-      "sha256": "375c5f802554bd526db4bcbadf5fed39527e1149f4bf35e22b32b122aaa05545",
+      "size": 30350897,
+      "sha256": "9a3380e2483ca0a0bbd27b513c4c81213503b33ef0df0ecd5cfbaa11769e37eb",
       "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/captivaink.zip",
       "preview": "previews/captivaink.png"
     },
@@ -146,8 +146,8 @@
           "blur": true
         }
       },
-      "size": 24997554,
-      "sha256": "08eeca2b95826bbbb37f8a63e8e77e8543b2fa5a9fd5c5c0e7b8cb8b3c95196b",
+      "size": 25045275,
+      "sha256": "e72f728fd19e75657dd8cdafe9d7ad9012858a1541d8dadd0d6280db83ada121",
       "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/clapper.zip",
       "preview": "previews/clapper.png"
     },
@@ -180,8 +180,8 @@
           "blur": true
         }
       },
-      "size": 75471956,
-      "sha256": "69f50b1d77f3eb56ee188df459476c9c516e80df130cb8e4a7c12036e04110d6",
+      "size": 75632914,
+      "sha256": "de1864491a7ac4236c4122f46c1090718a8a7460ce231802c216ce8656369c8e",
       "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/clapper-varnish.zip",
       "preview": "previews/clapper-varnish.png"
     },
@@ -214,8 +214,8 @@
           "blur": true
         }
       },
-      "size": 66842953,
-      "sha256": "9ded4764d7ea34808bc1665aaef3e65e7c66119a0cca40d309454a39fc7debde",
+      "size": 66987519,
+      "sha256": "35f05ed1b76511cf70db81d5254853eacdab2778fad81123d23c71c470a520da",
       "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/dunes.zip",
       "preview": "previews/dunes.png"
     },
@@ -248,8 +248,8 @@
           "blur": true
         }
       },
-      "size": 100315355,
-      "sha256": "454127e620335c51cda91a24d0eef722ba5792bb0999961adb8dcfa300f2a3fa",
+      "size": 100547583,
+      "sha256": "78666d13b7e679eb456b416cf9b6e1ecfea8d6e0b46941a6c8c69865564a80b7",
       "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/forma.zip",
       "preview": "previews/forma.png"
     },
@@ -282,8 +282,8 @@
           "blur": true
         }
       },
-      "size": 90176711,
-      "sha256": "9d2e2b37ad377266bd167914f35462cc1eebf897d9dbbfdff1ce72fa6fbc7391",
+      "size": 90370708,
+      "sha256": "e647e0920bdf7cd51890c11639bc8bfb5ba0d7f0004e8ec8adec49d2ec4286ca",
       "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/glitch.zip",
       "preview": "previews/glitch.png"
     },
@@ -316,8 +316,8 @@
           "blur": true
         }
       },
-      "size": 89762815,
-      "sha256": "53427cff2899f127e704a7f67bedf95246a460bc0619a516e4ddc9a602342eb5",
+      "size": 89924178,
+      "sha256": "1970ed2fec77ea86e7ab9d1485c4edc56f0f464d15b1842d43e9732478a2926e",
       "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/linocut.zip",
       "preview": "previews/linocut.png"
     },
@@ -327,16 +327,196 @@
       "icons": 289,
       "wallpapers": [
         {
-          "name": "PearlTrefoil",
-          "title": "Pearl Trefoil",
+          "name": "AmberFlight",
+          "title": "Amber Flight",
           "files": [
             {
-              "file": "wallpapers/PearlTrefoil-2560x1440.png",
+              "file": "wallpapers/AmberFlight-2560x1600.png",
               "width": 2560,
-              "height": 1440
+              "height": 1600
             }
           ],
           "thumb": "previews/longshadow-wall-0.jpg"
+        },
+        {
+          "name": "CrimsonKnight",
+          "title": "Crimson Knight",
+          "files": [
+            {
+              "file": "wallpapers/CrimsonKnight-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/longshadow-wall-1.jpg"
+        },
+        {
+          "name": "DawnPassage",
+          "title": "Dawn Passage",
+          "files": [
+            {
+              "file": "wallpapers/DawnPassage-3840x2400.png",
+              "width": 3840,
+              "height": 2400
+            }
+          ],
+          "thumb": "previews/longshadow-wall-2.jpg"
+        },
+        {
+          "name": "FirstLight",
+          "title": "First Light",
+          "files": [
+            {
+              "file": "wallpapers/FirstLight-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/longshadow-wall-3.jpg"
+        },
+        {
+          "name": "IslandClipper",
+          "title": "Island Clipper",
+          "files": [
+            {
+              "file": "wallpapers/IslandClipper-3840x2400.png",
+              "width": 3840,
+              "height": 2400
+            }
+          ],
+          "thumb": "previews/longshadow-wall-4.jpg"
+        },
+        {
+          "name": "JadeCanopy",
+          "title": "Jade Canopy",
+          "files": [
+            {
+              "file": "wallpapers/JadeCanopy-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/longshadow-wall-5.jpg"
+        },
+        {
+          "name": "LunarSentinel",
+          "title": "Lunar Sentinel",
+          "files": [
+            {
+              "file": "wallpapers/LunarSentinel-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/longshadow-wall-6.jpg"
+        },
+        {
+          "name": "MidnightExpress",
+          "title": "Midnight Express",
+          "files": [
+            {
+              "file": "wallpapers/MidnightExpress-3840x2400.png",
+              "width": 3840,
+              "height": 2400
+            }
+          ],
+          "thumb": "previews/longshadow-wall-7.jpg"
+        },
+        {
+          "name": "Moonweaver",
+          "title": "Moonweaver",
+          "files": [
+            {
+              "file": "wallpapers/Moonweaver-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/longshadow-wall-8.jpg"
+        },
+        {
+          "name": "OceanSpiral",
+          "title": "Ocean Spiral",
+          "files": [
+            {
+              "file": "wallpapers/OceanSpiral-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/longshadow-wall-9.jpg"
+        },
+        {
+          "name": "OrbitalReentry",
+          "title": "Orbital Reentry",
+          "files": [
+            {
+              "file": "wallpapers/OrbitalReentry-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/longshadow-wall-10.jpg"
+        },
+        {
+          "name": "Riviera",
+          "title": "Riviera",
+          "files": [
+            {
+              "file": "wallpapers/Riviera-3840x2400.png",
+              "width": 3840,
+              "height": 2400
+            }
+          ],
+          "thumb": "previews/longshadow-wall-11.jpg"
+        },
+        {
+          "name": "SaturnHalo",
+          "title": "Saturn Halo",
+          "files": [
+            {
+              "file": "wallpapers/SaturnHalo-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/longshadow-wall-12.jpg"
+        },
+        {
+          "name": "SleepingEmber",
+          "title": "Sleeping Ember",
+          "files": [
+            {
+              "file": "wallpapers/SleepingEmber-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/longshadow-wall-13.jpg"
+        },
+        {
+          "name": "TidalCrescent",
+          "title": "Tidal Crescent",
+          "files": [
+            {
+              "file": "wallpapers/TidalCrescent-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/longshadow-wall-14.jpg"
+        },
+        {
+          "name": "VelvetJazz",
+          "title": "Velvet Jazz",
+          "files": [
+            {
+              "file": "wallpapers/VelvetJazz-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/longshadow-wall-15.jpg"
         }
       ],
       "look": {
@@ -350,8 +530,8 @@
           "blur": true
         }
       },
-      "size": 72718712,
-      "sha256": "4553880443de7aecc947e3de567719f6ab7ba60698834650ef2a6c5ae1df4e70",
+      "size": 141650210,
+      "sha256": "a4c2c1b924bad4dbc45134f825cc81012554aa66c79d7c6711164378a507cc54",
       "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/longshadow.zip",
       "preview": "previews/longshadow.png"
     },
@@ -384,8 +564,8 @@
           "blur": true
         }
       },
-      "size": 169865320,
-      "sha256": "b00244b2d587638e83b52c607c35081e8130a016604072ff8413e0710e10fb27",
+      "size": 170255268,
+      "sha256": "8c96b9f108edb449818221a708018861f83f6f342d947e1acfa4502853553751",
       "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/lowpoly.zip",
       "preview": "previews/lowpoly.png"
     },
@@ -430,8 +610,8 @@
           "blur": true
         }
       },
-      "size": 196186569,
-      "sha256": "561ea10fe3d2979889a089a45da5c30e60f8889b9308a1e695dffb27f58dac0a",
+      "size": 196625803,
+      "sha256": "025fcc2718cf61855e66e38f930c107e89a46e72a2ec36cc1df27abb2726983e",
       "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/mosaic.zip",
       "preview": "previews/mosaic.png"
     },
@@ -464,8 +644,8 @@
           "blur": true
         }
       },
-      "size": 59457236,
-      "sha256": "32bdbbbbfb26e890d3692cb70ba7ebd64f413ba3b4756b2f5d8eb0a2ab3b17a8",
+      "size": 59575055,
+      "sha256": "1c1d535bc6f27b32d5c935223c7d64c3a24fb5aaee3eb26168c6768bf1feaa38",
       "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/origami.zip",
       "preview": "previews/origami.png"
     },
@@ -498,8 +678,8 @@
           "blur": true
         }
       },
-      "size": 165797756,
-      "sha256": "9c14e983f69516cb211b6d34df24b7760fa5c773ad2fcee1b05bc4dc22b97f18",
+      "size": 166167866,
+      "sha256": "948d8235201348c41a7e7c5ef29bdf1d3b3f6fac5e17a117c664c45eab8eb4e6",
       "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/sapphire.zip",
       "preview": "previews/sapphire.png"
     },
@@ -592,8 +772,8 @@
           "blur": true
         }
       },
-      "size": 189861912,
-      "sha256": "c064d7072014e05be9557f6e4378502fb6bd610ff078c68d7e7ab0aeb2530886",
+      "size": 190205343,
+      "sha256": "a8534b036a19f03fd8d83f70f1143d053e3feccd002542f9d822a75673b37ad6",
       "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/vitrail.zip",
       "preview": "previews/vitrail.png"
     }

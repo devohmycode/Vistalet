@@ -1,0 +1,167 @@
+{
+  "artdeco": {
+    "face": "ClockFace",
+    "centre": [
+      0.4707,
+      0.4941
+    ],
+    "radius": 0.1671,
+    "hands": "#FFE092",
+    "second": "#E8503A",
+    "width": 0.16
+  },
+  "bokeh": {
+    "face": "ClockFace",
+    "centre": [
+      0.4707,
+      0.5031
+    ],
+    "radius": 0.2048,
+    "hands": "#FFFFFF",
+    "second": "#E8503A",
+    "width": 0.16
+  },
+  "captivaink": {
+    "face": "ClockFace",
+    "centre": [
+      0.4707,
+      0.499
+    ],
+    "radius": 0.1833,
+    "hands": "#000000",
+    "second": "#E8503A",
+    "width": 0.16
+  },
+  "clapper": {
+    "face": "ClockFace",
+    "centre": [
+      0.48,
+      0.6131
+    ],
+    "radius": 0.1653,
+    "hands": "#ECECEA",
+    "second": "#E8503A",
+    "width": 0.16
+  },
+  "clapper-varnish": {
+    "face": "ClockFace",
+    "centre": [
+      0.4783,
+      0.6131
+    ],
+    "radius": 0.1653,
+    "hands": "#DDDDDA",
+    "second": "#E8503A",
+    "width": 0.16
+  },
+  "dunes": {
+    "face": "ClockFace",
+    "centre": [
+      0.4724,
+      0.4876
+    ],
+    "radius": 0.203,
+    "hands": "#F5F5F6",
+    "second": "#E8503A",
+    "width": 0.16
+  },
+  "forma": {
+    "face": "ClockFace",
+    "centre": [
+      0.4643,
+      0.371
+    ],
+    "radius": 0.1384,
+    "hands": "#1970C5",
+    "second": "#E8503A",
+    "width": 0.16
+  },
+  "glitch": {
+    "face": "ClockFace",
+    "centre": [
+      0.4883,
+      0.4837
+    ],
+    "radius": 0.2066,
+    "hands": "#9DB5FF",
+    "second": "#E8503A",
+    "width": 0.16
+  },
+  "linocut": {
+    "face": "ClockFace",
+    "centre": [
+      0.4876,
+      0.4893
+    ],
+    "radius": 0.1905,
+    "hands": "#1B1815",
+    "second": "#E8503A",
+    "width": 0.16
+  },
+  "longshadow": {
+    "face": "ClockFace",
+    "centre": [
+      0.4787,
+      0.481
+    ],
+    "radius": 0.1887,
+    "hands": "#F6F7F7",
+    "second": "#E8503A",
+    "width": 0.16
+  },
+  "lowpoly": {
+    "face": "ClockFace",
+    "centre": [
+      0.4666,
+      0.4934
+    ],
+    "radius": 0.1905,
+    "hands": "#FBEFF0",
+    "second": "#E8503A",
+    "width": 0.16
+  },
+  "mosaic": {
+    "face": "ClockFace",
+    "centre": [
+      0.5052,
+      0.4834
+    ],
+    "radius": 0.1294,
+    "hands": "#0D7FBC",
+    "second": "#E8503A",
+    "width": 0.16
+  },
+  "origami": {
+    "face": "ClockFace",
+    "centre": [
+      0.5,
+      0.5
+    ],
+    "radius": 0.1868,
+    "hands": "#6776C7",
+    "second": "#E8503A",
+    "width": 0.16
+  },
+  "sapphire": {
+    "face": "ClockFace",
+    "centre": [
+      0.4783,
+      0.4869
+    ],
+    "radius": 0.1941,
+    "hands": "#BBF0FB",
+    "second": "#E8503A",
+    "width": 0.16
+  },
+  "vitrail": {
+    "face": "ClockFace",
+    "centre": [
+      0.4648,
+      0.491
+    ],
+    "radius": 0.2013,
+    "hands": "#FBDC9D",
+    "second": "#E8503A",
+    "width": 0.16
+  }
+}

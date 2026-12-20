@@ -99,6 +99,15 @@ def pictures(style: Path) -> dict[str, Path]:
     return found
 
 
+def clock_of(theme: str) -> dict | None:
+    """The theme's clock for Moorlet's dock (its dial without hands, where the hands go), when
+    clock/ has one for it."""
+    table = ROOT / "clock" / "clock.json"
+    if not table.is_file() or not (ROOT / "clock" / theme / "ClockFace.png").is_file():
+        return None
+    return json.loads(table.read_text(encoding="utf-8")).get(theme)
+
+
 def build_zip(style: Path, walls: list[dict], out: Path) -> int:
     """Writes the theme's pack; the number of icons it holds."""
     icons = sorted(style.glob("*.ico"))
@@ -109,9 +118,15 @@ def build_zip(style: Path, walls: list[dict], out: Path) -> int:
         # The license goes with every pack, with the notice on the brands' logos.
         for name in ("LICENSE", "NOTICE.md"):
             z.write(ROOT / name, name)
+        # Its look, with its clock for Moorlet's dock (clock/clock.json, see clock_faces.py).
         look = style / "vistalet.json"
-        if look.is_file():
-            z.write(look, "vistalet.json")
+        settings = json.loads(look.read_text(encoding="utf-8")) if look.is_file() else {}
+        clock = clock_of(style.name)
+        if clock:
+            settings["clock"] = clock
+            z.write(ROOT / "clock" / style.name / "ClockFace.png", "PNG/ClockFace.png", compress_type=zipfile.ZIP_STORED)
+        if settings:
+            z.writestr("vistalet.json", json.dumps(settings, ensure_ascii=False, indent=2) + "\n")
         # The style's own credits (scenes, emblems, marks), when it has them.
         credits = style / "NOTICE.txt"
         if credits.is_file():
