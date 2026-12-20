@@ -1,0 +1,601 @@
+{
+  "version": 2,
+  "license": "CC-BY-NC-ND-4.0",
+  "notice": "NOTICE.md",
+  "themes": [
+    {
+      "id": "artdeco",
+      "name": "Artdeco",
+      "icons": 289,
+      "wallpapers": [
+        {
+          "name": "MidnightPlumage",
+          "title": "Midnight Plumage",
+          "files": [
+            {
+              "file": "wallpapers/MidnightPlumage-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/artdeco-wall-0.jpg"
+        },
+        {
+          "name": "OnyxEclipse",
+          "title": "Onyx Eclipse",
+          "files": [
+            {
+              "file": "wallpapers/OnyxEclipse-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/artdeco-wall-1.jpg"
+        }
+      ],
+      "look": {
+        "tint": "dark",
+        "bar": {
+          "glass": 1,
+          "blur": true
+        },
+        "dock": {
+          "glass": 1,
+          "blur": true
+        }
+      },
+      "size": 203924502,
+      "sha256": "3eb7b4e81de8a09cddd01e6835df58604904cff2dc4668885b67fe19629132ff",
+      "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/artdeco.zip",
+      "preview": "previews/artdeco.png"
+    },
+    {
+      "id": "bokeh",
+      "name": "Bokeh",
+      "icons": 289,
+      "wallpapers": [
+        {
+          "name": "MoonlitDrift",
+          "title": "Moonlit Drift",
+          "files": [
+            {
+              "file": "wallpapers/MoonlitDrift-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/bokeh-wall-0.jpg"
+        }
+      ],
+      "look": {
+        "tint": "dark",
+        "bar": {
+          "glass": 1,
+          "blur": true
+        },
+        "dock": {
+          "glass": 1,
+          "blur": true
+        }
+      },
+      "size": 98865165,
+      "sha256": "b90ce9712e1497e4ac13f47a8311744fe5df69f43546af8b8372b9a984e015ad",
+      "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/bokeh.zip",
+      "preview": "previews/bokeh.png"
+    },
+    {
+      "id": "captivaink",
+      "name": "Captivaink",
+      "icons": 289,
+      "wallpapers": [
+        {
+          "name": "RooftopNocturne",
+          "title": "Rooftop Nocturne",
+          "files": [
+            {
+              "file": "wallpapers/RooftopNocturne-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/captivaink-wall-0.jpg"
+        }
+      ],
+      "look": {
+        "tint": "dark",
+        "bar": {
+          "glass": 1,
+          "blur": true
+        },
+        "dock": {
+          "glass": 1,
+          "blur": true
+        }
+      },
+      "size": 30305189,
+      "sha256": "375c5f802554bd526db4bcbadf5fed39527e1149f4bf35e22b32b122aaa05545",
+      "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/captivaink.zip",
+      "preview": "previews/captivaink.png"
+    },
+    {
+      "id": "clapper",
+      "name": "Clapper",
+      "icons": 289,
+      "wallpapers": [
+        {
+          "name": "QuietOnSet",
+          "title": "Quiet On Set",
+          "files": [
+            {
+              "file": "wallpapers/QuietOnSet-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/clapper-wall-0.jpg"
+        }
+      ],
+      "look": {
+        "tint": "dark",
+        "bar": {
+          "glass": 1,
+          "blur": true
+        },
+        "dock": {
+          "glass": 1,
+          "blur": true
+        }
+      },
+      "size": 24997554,
+      "sha256": "08eeca2b95826bbbb37f8a63e8e77e8543b2fa5a9fd5c5c0e7b8cb8b3c95196b",
+      "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/clapper.zip",
+      "preview": "previews/clapper.png"
+    },
+    {
+      "id": "clapper-varnish",
+      "name": "Clapper varnish",
+      "icons": 289,
+      "wallpapers": [
+        {
+          "name": "MidnightScreening",
+          "title": "Midnight Screening",
+          "files": [
+            {
+              "file": "wallpapers/MidnightScreening-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/clapper-varnish-wall-0.jpg"
+        }
+      ],
+      "look": {
+        "tint": "dark",
+        "bar": {
+          "glass": 1,
+          "blur": true
+        },
+        "dock": {
+          "glass": 1,
+          "blur": true
+        }
+      },
+      "size": 75471956,
+      "sha256": "69f50b1d77f3eb56ee188df459476c9c516e80df130cb8e4a7c12036e04110d6",
+      "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/clapper-varnish.zip",
+      "preview": "previews/clapper-varnish.png"
+    },
+    {
+      "id": "dunes",
+      "name": "Dunes",
+      "icons": 289,
+      "wallpapers": [
+        {
+          "name": "OpalRidge",
+          "title": "Opal Ridge",
+          "files": [
+            {
+              "file": "wallpapers/OpalRidge-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/dunes-wall-0.jpg"
+        }
+      ],
+      "look": {
+        "tint": "dark",
+        "bar": {
+          "glass": 1,
+          "blur": true
+        },
+        "dock": {
+          "glass": 1,
+          "blur": true
+        }
+      },
+      "size": 66842953,
+      "sha256": "9ded4764d7ea34808bc1665aaef3e65e7c66119a0cca40d309454a39fc7debde",
+      "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/dunes.zip",
+      "preview": "previews/dunes.png"
+    },
+    {
+      "id": "forma",
+      "name": "Forma",
+      "icons": 289,
+      "wallpapers": [
+        {
+          "name": "ListeningBreak",
+          "title": "Listening Break",
+          "files": [
+            {
+              "file": "wallpapers/ListeningBreak-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/forma-wall-0.jpg"
+        }
+      ],
+      "look": {
+        "tint": "dark",
+        "bar": {
+          "glass": 1,
+          "blur": true
+        },
+        "dock": {
+          "glass": 1,
+          "blur": true
+        }
+      },
+      "size": 100315355,
+      "sha256": "454127e620335c51cda91a24d0eef722ba5792bb0999961adb8dcfa300f2a3fa",
+      "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/forma.zip",
+      "preview": "previews/forma.png"
+    },
+    {
+      "id": "glitch",
+      "name": "Glitch",
+      "icons": 289,
+      "wallpapers": [
+        {
+          "name": "SignalDrift",
+          "title": "Signal Drift",
+          "files": [
+            {
+              "file": "wallpapers/SignalDrift-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/glitch-wall-0.jpg"
+        }
+      ],
+      "look": {
+        "tint": "dark",
+        "bar": {
+          "glass": 1,
+          "blur": true
+        },
+        "dock": {
+          "glass": 1,
+          "blur": true
+        }
+      },
+      "size": 90176711,
+      "sha256": "9d2e2b37ad377266bd167914f35462cc1eebf897d9dbbfdff1ce72fa6fbc7391",
+      "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/glitch.zip",
+      "preview": "previews/glitch.png"
+    },
+    {
+      "id": "linocut",
+      "name": "Linocut",
+      "icons": 289,
+      "wallpapers": [
+        {
+          "name": "FirstLight",
+          "title": "First Light",
+          "files": [
+            {
+              "file": "wallpapers/FirstLight-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/linocut-wall-0.jpg"
+        }
+      ],
+      "look": {
+        "tint": "dark",
+        "bar": {
+          "glass": 1,
+          "blur": true
+        },
+        "dock": {
+          "glass": 1,
+          "blur": true
+        }
+      },
+      "size": 89762815,
+      "sha256": "53427cff2899f127e704a7f67bedf95246a460bc0619a516e4ddc9a602342eb5",
+      "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/linocut.zip",
+      "preview": "previews/linocut.png"
+    },
+    {
+      "id": "longshadow",
+      "name": "Longshadow",
+      "icons": 289,
+      "wallpapers": [
+        {
+          "name": "PearlTrefoil",
+          "title": "Pearl Trefoil",
+          "files": [
+            {
+              "file": "wallpapers/PearlTrefoil-2560x1440.png",
+              "width": 2560,
+              "height": 1440
+            }
+          ],
+          "thumb": "previews/longshadow-wall-0.jpg"
+        }
+      ],
+      "look": {
+        "tint": "dark",
+        "bar": {
+          "glass": 1,
+          "blur": true
+        },
+        "dock": {
+          "glass": 1,
+          "blur": true
+        }
+      },
+      "size": 72718712,
+      "sha256": "4553880443de7aecc947e3de567719f6ab7ba60698834650ef2a6c5ae1df4e70",
+      "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/longshadow.zip",
+      "preview": "previews/longshadow.png"
+    },
+    {
+      "id": "lowpoly",
+      "name": "Lowpoly",
+      "icons": 289,
+      "wallpapers": [
+        {
+          "name": "OpalTide",
+          "title": "Opal Tide",
+          "files": [
+            {
+              "file": "wallpapers/OpalTide-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/lowpoly-wall-0.jpg"
+        }
+      ],
+      "look": {
+        "tint": "dark",
+        "bar": {
+          "glass": 1,
+          "blur": true
+        },
+        "dock": {
+          "glass": 1,
+          "blur": true
+        }
+      },
+      "size": 169865320,
+      "sha256": "b00244b2d587638e83b52c607c35081e8130a016604072ff8413e0710e10fb27",
+      "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/lowpoly.zip",
+      "preview": "previews/lowpoly.png"
+    },
+    {
+      "id": "mosaic",
+      "name": "Mosaic",
+      "icons": 289,
+      "wallpapers": [
+        {
+          "name": "AtlantisFiligree",
+          "title": "Atlantis Filigree",
+          "files": [
+            {
+              "file": "wallpapers/AtlantisFiligree-2560x1440.png",
+              "width": 2560,
+              "height": 1440
+            }
+          ],
+          "thumb": "previews/mosaic-wall-0.jpg"
+        },
+        {
+          "name": "AtlantisSapphire",
+          "title": "Atlantis Sapphire",
+          "files": [
+            {
+              "file": "wallpapers/AtlantisSapphire-2560x1440.png",
+              "width": 2560,
+              "height": 1440
+            }
+          ],
+          "thumb": "previews/mosaic-wall-1.jpg"
+        }
+      ],
+      "look": {
+        "tint": "dark",
+        "bar": {
+          "glass": 1,
+          "blur": true
+        },
+        "dock": {
+          "glass": 1,
+          "blur": true
+        }
+      },
+      "size": 196186569,
+      "sha256": "561ea10fe3d2979889a089a45da5c30e60f8889b9308a1e695dffb27f58dac0a",
+      "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/mosaic.zip",
+      "preview": "previews/mosaic.png"
+    },
+    {
+      "id": "origami",
+      "name": "Origami",
+      "icons": 289,
+      "wallpapers": [
+        {
+          "name": "FoldedNectar",
+          "title": "Folded Nectar",
+          "files": [
+            {
+              "file": "wallpapers/FoldedNectar-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/origami-wall-0.jpg"
+        }
+      ],
+      "look": {
+        "tint": "dark",
+        "bar": {
+          "glass": 1,
+          "blur": true
+        },
+        "dock": {
+          "glass": 1,
+          "blur": true
+        }
+      },
+      "size": 59457236,
+      "sha256": "32bdbbbbfb26e890d3692cb70ba7ebd64f413ba3b4756b2f5d8eb0a2ab3b17a8",
+      "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/origami.zip",
+      "preview": "previews/origami.png"
+    },
+    {
+      "id": "sapphire",
+      "name": "Sapphire",
+      "icons": 289,
+      "wallpapers": [
+        {
+          "name": "SapphireOrbit",
+          "title": "Sapphire Orbit",
+          "files": [
+            {
+              "file": "wallpapers/SapphireOrbit-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/sapphire-wall-0.jpg"
+        }
+      ],
+      "look": {
+        "tint": "dark",
+        "bar": {
+          "glass": 1,
+          "blur": true
+        },
+        "dock": {
+          "glass": 1,
+          "blur": true
+        }
+      },
+      "size": 165797756,
+      "sha256": "9c14e983f69516cb211b6d34df24b7760fa5c773ad2fcee1b05bc4dc22b97f18",
+      "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/sapphire.zip",
+      "preview": "previews/sapphire.png"
+    },
+    {
+      "id": "vitrail",
+      "name": "Vitrail",
+      "icons": 289,
+      "wallpapers": [
+        {
+          "name": "",
+          "title": "Vitrail",
+          "files": [
+            {
+              "file": "wallpapers/2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/vitrail-wall-0.jpg"
+        },
+        {
+          "name": "AmberFox-Shaded",
+          "title": "Amber Fox Shaded",
+          "files": [
+            {
+              "file": "wallpapers/AmberFox-Shaded-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/vitrail-wall-1.jpg"
+        },
+        {
+          "name": "Beacon-Shaded",
+          "title": "Beacon Shaded",
+          "files": [
+            {
+              "file": "wallpapers/Beacon-Shaded-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/vitrail-wall-2.jpg"
+        },
+        {
+          "name": "EmeraldTide",
+          "title": "Emerald Tide",
+          "files": [
+            {
+              "file": "wallpapers/EmeraldTide-2560x1440.png",
+              "width": 2560,
+              "height": 1440
+            }
+          ],
+          "thumb": "previews/vitrail-wall-3.jpg"
+        },
+        {
+          "name": "JadeArcades",
+          "title": "Jade Arcades",
+          "files": [
+            {
+              "file": "wallpapers/JadeArcades-2560x1440.png",
+              "width": 2560,
+              "height": 1440
+            }
+          ],
+          "thumb": "previews/vitrail-wall-4.jpg"
+        },
+        {
+          "name": "JadePool",
+          "title": "Jade Pool",
+          "files": [
+            {
+              "file": "wallpapers/JadePool-2560x1600.png",
+              "width": 2560,
+              "height": 1600
+            }
+          ],
+          "thumb": "previews/vitrail-wall-5.jpg"
+        }
+      ],
+      "look": {
+        "tint": "dark",
+        "bar": {
+          "glass": 1,
+          "blur": true
+        },
+        "dock": {
+          "glass": 1,
+          "blur": true
+        }
+      },
+      "size": 189861912,
+      "sha256": "c064d7072014e05be9557f6e4378502fb6bd610ff078c68d7e7ab0aeb2530886",
+      "url": "https://github.com/devohmycode/Vistalet/releases/download/themes/vitrail.zip",
+      "preview": "previews/vitrail.png"
+    }
+  ]
+}
